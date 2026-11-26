@@ -1,2 +1,6 @@
 .vscode/
 desktop.ini
+
+# local icon-update helper (not published)
+/Icon-Update.ps1
+/Icon-Update.cmd
